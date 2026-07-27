@@ -1,0 +1,11 @@
+﻿bin/
+obj/
+.vs/
+*.user
+*.suo
+packages/
+*.nupkg
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
